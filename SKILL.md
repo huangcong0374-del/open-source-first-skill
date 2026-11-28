@@ -27,3 +27,12 @@ description: 用户想从产品想法搭建项目、实现需要拆分的大功�
 - 实现或测试发现新依赖时，调整剩余任务和依赖关系。新增且属于原目标的任务也执行完整循环。恢复工作时先核对已有改动、计划和验证结果，从下一个未完成的可执行任务继续。
 - 子任务完成后，从正常入口验证用户的整体验收条件。整体验收发现问题时，补一个可验证的子任务并执行同样的循环，再回到整体验收。
 - 最终汇报实际交付的功能、关键开源参考、测试结果和仍有阻塞的事项。
+
+## 按任务查阅选型和复用资料
+
+- 通用库和组件选型，查 [常见生态与替代方案](references/common-ecosystems.md)。
+- Shader、动画、渲染或复杂特效移植，查 [特效与 Shader 复用](references/creative-and-shaders.md)。
+- 新项目选架构或需要成熟的产品底座，查 [产品级开源替代方案](references/product-level-alternatives.md)。
+- 需要构造检索词或定位官方文档、原始源码，查 [搜索与源码查阅手册](references/search-playbook.md)。
+
+这些资料来自[原版参考资料](https://github.com/huguangyu666/open-source-first-skill/tree/dc76aaa42c2cf62b1ef73e38fe29ac8868d2a500/references)，沿用[原项目许可证](references/LICENSE)。将其中的选型、版本和代码示例视为搜索线索。每项仍按当前验收条件单独搜索 GitHub，核对候选的现行版本、兼容性和许可证，再按本技能的流程实现和测试。
